@@ -272,7 +272,6 @@ _This course is a sibling version of the original ["How to CAD Almost Anything"]
 
 **Session Recordings:** 
 * Asynchronous: https://youtu.be/96I61oaYJ_c.
-* In-person: To be posted.
 
 **Session Slides and File Parts:** Available at the [Session 6](https://github.com/andyeske/How-to-CAD-Creo/tree/main/Session%20Files/Session%206) folder.
 
